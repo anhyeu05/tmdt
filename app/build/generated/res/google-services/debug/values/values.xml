@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_web_client_id" translatable="false">542180139831-0v13vjdkvdp7i98je2hdhimvof78j946.apps.googleusercontent.com</string>
+    <string name="firebase_database_url" translatable="false">https://appfoodcoppy-default-rtdb.firebaseio.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">542180139831</string>
+    <string name="google_api_key" translatable="false">AIzaSyDM6a6o9OXA2A-NvhQZhkRnWBT3W9EKoMc</string>
+    <string name="google_app_id" translatable="false">1:542180139831:android:09d4538b8c95e45466b0b2</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDM6a6o9OXA2A-NvhQZhkRnWBT3W9EKoMc</string>
+    <string name="google_storage_bucket" translatable="false">appfoodcoppy.appspot.com</string>
+    <string name="project_id" translatable="false">appfoodcoppy</string>
+</resources>
